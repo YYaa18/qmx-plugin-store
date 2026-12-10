@@ -41,7 +41,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len(catalog["plugins"]), 1)
         plugin = catalog["plugins"][0]
         self.assertEqual(plugin["id"], "dsh_fs_search")
-        self.assertEqual(plugin["version"], "0.1.0")
+        self.assertEqual(plugin["version"], "0.1.1")
         self.assertEqual(plugin["source"], {
             "kind": "dsh-upstream",
             "package": "@deepseek-ai/dsh-tool-fs-search",
@@ -53,7 +53,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(plugin["engines"]["qimingxing"], ">=2.4.0 <3.0.0")
         self.assertEqual(plugin["archive_url"],
             "https://github.com/YYaa18/qmx-plugin-store/releases/download/"
-            "dsh_fs_search-v0.1.0/dsh_fs_search-0.1.0.zip")
+            "dsh_fs_search-v0.1.1/dsh_fs_search-0.1.1.zip")
 
     def test_archive_and_tree_hashes_match_catalog(self):
         plugin = catalog_copy()["plugins"][0]
