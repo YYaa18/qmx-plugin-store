@@ -1,0 +1,88 @@
+manifest_version: 1
+id: dsh_fs_search
+version: 0.1.0
+trust_tier: sandboxed
+platforms: [darwin]
+engines:
+  qimingxing: ">=2.4.0 <3.0.0"
+permissions:
+  allow_network: false
+  allowed_domains: []
+  readable_paths:
+    - $WORKSPACE
+  writable_paths: []
+  host_capabilities: []
+config_schema:
+  type: object
+  properties: {}
+contributes:
+  tools:
+    - name: glob
+      description: "DSH-compatible file discovery by glob pattern, including hidden files and excluding VCS metadata."
+      default_risk: safe
+      read_only: true
+      concurrency_safe: true
+      expose_in_router: false
+      effects:
+        read_fs: true
+        write_fs: false
+        network: false
+        exec_process: false
+      parameters_schema:
+        type: object
+        properties:
+          pattern:
+            type: string
+            description: "Glob pattern; a pattern without / matches basenames at any depth."
+          path:
+            type: string
+            description: "Absolute directory to search."
+            x-qmx-path-role: read
+        required: [pattern, path]
+      output_schema:
+        type: object
+        properties:
+          paths:
+            type: array
+            items: {type: string}
+          truncated: {type: boolean}
+        required: [paths, truncated]
+    - name: grep
+      description: "DSH-compatible line-oriented content search with a regular expression."
+      default_risk: safe
+      read_only: true
+      concurrency_safe: true
+      expose_in_router: false
+      effects:
+        read_fs: true
+        write_fs: false
+        network: false
+        exec_process: false
+      parameters_schema:
+        type: object
+        properties:
+          pattern:
+            type: string
+            description: "Regular expression to search for."
+          path:
+            type: string
+            description: "Absolute directory to search."
+            x-qmx-path-role: read
+          include:
+            type: string
+            description: "Optional positive glob filename filter."
+        required: [pattern, path]
+      output_schema:
+        type: object
+        properties:
+          matches:
+            type: array
+            items:
+              type: object
+              properties:
+                path: {type: string}
+                line: {type: integer}
+                text: {type: string}
+              required: [path, line, text]
+          truncated: {type: boolean}
+        required: [matches, truncated]

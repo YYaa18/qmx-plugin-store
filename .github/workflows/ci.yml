@@ -1,0 +1,25 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate catalog
+        run: python3 tools/validate_catalog.py
+      - name: Run tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Build and check deterministic archive
+        run: |
+          python3 tools/build_package.py --plugin dsh_fs_search --output dist/dsh_fs_search-0.1.0.zip
+          python3 tools/build_package.py --plugin dsh_fs_search --output dist/dsh_fs_search-0.1.0.zip --check

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "store": {
+    "id": "qmx-plugin-store",
+    "display_name": "QMX Plugin Store",
+    "catalog_revision": 2,
+    "published_at": "2026-12-10T13:40:40.048527Z"
+  },
+  "plugins": [
+    {
+      "id": "dsh_fs_search",
+      "name": "DSH File Search",
+      "summary": "DSH-compatible read-only file discovery and content search with glob and grep.",
+      "version": "0.1.0",
+      "category": "filesystem",
+      "tags": [
+        "search",
+        "files",
+        "dsh"
+      ],
+      "trust_tier": "sandboxed",
+      "compatibility": "QMX >=2.4.0 <3.0.0 on macOS; DSH glob/grep argument and result compatibility.",
+      "license": "MIT",
+      "source": {
+        "kind": "dsh-upstream",
+        "package": "@deepseek-ai/dsh-tool-fs-search",
+        "version": "0.2.3-alpha.4",
+        "repository": "https://github.com/deepseek-ai/deepseek-harness",
+        "commit": "da0d9842537f4ce472691d53ad9467eaa5a0b0a8",
+        "path": "packages/fs/tool-fs-search"
+      },
+      "engines": {
+        "qimingxing": ">=2.4.0 <3.0.0"
+      },
+      "platforms": [
+        "darwin"
+      ],
+      "icon_url": "",
+      "archive_url": "https://github.com/YYaa18/qmx-plugin-store/releases/download/dsh_fs_search-v0.1.0/dsh_fs_search-0.1.0.zip",
+      "archive_sha256": "39929771c2869326cdb2a85ed2acd33d8bc3f610d6b6d28c16193b663dfa8cd1",
+      "archive_size": 5581,
+      "tree_sha256": "d8f25cc896d46ca0be119db1cbcec4b02d3aba54b8564e50872b8a97fb58bbac"
+    }
+  ]
+}
