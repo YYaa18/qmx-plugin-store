@@ -1,5 +1,7 @@
 # QMX Plugin Store
 
+[![CI](https://github.com/YYaa18/qmx-plugin-store/actions/workflows/ci.yml/badge.svg)](https://github.com/YYaa18/qmx-plugin-store/actions/workflows/ci.yml)
+
 A curated catalog of DSH-compatible plugins for Qimingxing, published at
 `YYaa18/qmx-plugin-store`. This repository is the catalog and release source;
 QMX installs hash-verified ZIP archives from GitHub Releases.

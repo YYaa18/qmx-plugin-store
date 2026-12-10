@@ -1,6 +1,6 @@
 manifest_version: 1
 id: dsh_fs_search
-version: 0.1.0
+version: 0.1.1
 trust_tier: sandboxed
 platforms: [darwin]
 engines:

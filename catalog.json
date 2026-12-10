@@ -3,15 +3,15 @@
   "store": {
     "id": "qmx-plugin-store",
     "display_name": "QMX Plugin Store",
-    "catalog_revision": 2,
-    "published_at": "2026-12-10T13:40:40.048527Z"
+    "catalog_revision": 3,
+    "published_at": "2026-12-10T14:06:05.029350Z"
   },
   "plugins": [
     {
       "id": "dsh_fs_search",
       "name": "DSH File Search",
       "summary": "DSH-compatible read-only file discovery and content search with glob and grep.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "filesystem",
       "tags": [
         "search",
@@ -36,10 +36,10 @@
         "darwin"
       ],
       "icon_url": "",
-      "archive_url": "https://github.com/YYaa18/qmx-plugin-store/releases/download/dsh_fs_search-v0.1.0/dsh_fs_search-0.1.0.zip",
-      "archive_sha256": "39929771c2869326cdb2a85ed2acd33d8bc3f610d6b6d28c16193b663dfa8cd1",
+      "archive_url": "https://github.com/YYaa18/qmx-plugin-store/releases/download/dsh_fs_search-v0.1.1/dsh_fs_search-0.1.1.zip",
+      "archive_sha256": "1941c0ea5f45d7f773327a87ec006f1f60b1767b2001da52de67c142cac9a3b9",
       "archive_size": 5581,
-      "tree_sha256": "d8f25cc896d46ca0be119db1cbcec4b02d3aba54b8564e50872b8a97fb58bbac"
+      "tree_sha256": "a7b96fa365de7d29f6cac8b0cc4cc0e9e310e5c3eadb3225907b311570d3668e"
     }
   ]
 }
